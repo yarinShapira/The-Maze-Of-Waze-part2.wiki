@@ -4,7 +4,7 @@ When you open the file, you will see the game moves on a map in Google Earth.
 
 **KML_Looger class methods:**
 
-* openFile- 
-* addFruit- 
-* addRobot- 
- closeFile- 
+* openFile- This method writes a KML file from a given String (a file name). 
+* addFruit- This method writes a KML file which aims to add a fruit.
+* addRobot- This method writes a KML file which aims to add a robot.
+ closeFile- This method gives the accurate syntax to close the KML File.
